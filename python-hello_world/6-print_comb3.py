@@ -2,6 +2,6 @@
 for i in range(0,10):
 	for j in range(1,10):
 		if j>i and str(i)+str(j) != '89':
-			print(str(i)+str(j),end=', ')
+			print('{}{}'.format(i,j),end=', ')
 		elif str(i)+str(j) == '89':
-			print(str(i)+str(j))
+			print('{}{}'.format(i,j))
